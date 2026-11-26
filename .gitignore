@@ -6,3 +6,6 @@
 
 # Backend code: runs inside Ron's Google account, kept on Ron's PC only (Ron, 2026-11-27)
 /apps-script/
+
+# Local test tools (backend test page): never part of the public site
+/_dev/
