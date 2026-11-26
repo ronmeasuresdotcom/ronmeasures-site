@@ -1,0 +1,8 @@
+# Build brief and its source files: kept on Ron's PC, not part of the public site
+/CLAUDE.md
+/PROMPT.txt
+/checks.json
+/assets/funnel-halftone.png
+
+# Backend code: runs inside Ron's Google account, kept on Ron's PC only (Ron, 2026-11-27)
+/apps-script/

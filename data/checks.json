@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "totalChecks": 24,
+  "fullAuditChecks": 180,
+  "answers": [
+    "done",
+    "partly",
+    "missing"
+  ],
+  "scoring": "stage score = missing*2 + partly; biggest leak = highest score, ties go to the earlier stage; score 0 everywhere = no leak yet",
+  "stages": [
+    {
+      "id": "01",
+      "name": "Get noticed",
+      "areas": "Branding · profile and content · ads",
+      "checks": [
+        {
+          "id": 1,
+          "question": "Can a stranger tell what you do and who it's for from your bio in 5 seconds?",
+          "leak": "A visitor who can't place you in 5 seconds leaves before reading a post."
+        },
+        {
+          "id": 2,
+          "question": "Does your header or cover say what you do and point to one free thing?",
+          "leak": "Your header gets seen on each profile visit. Without an offer, it asks for nothing."
+        },
+        {
+          "id": 3,
+          "question": "Would people recognise your post without seeing your name?",
+          "leak": "If people can't spot your posts, each one starts from zero trust."
+        },
+        {
+          "id": 4,
+          "question": "Do you post for people ready to buy, as well as for people who found you today?",
+          "leak": "Posts for newcomers alone build followers with no path to buying."
+        },
+        {
+          "id": 5,
+          "question": "Does each post end with one clear next step?",
+          "leak": "No next step means the reader likes the post and moves on."
+        },
+        {
+          "id": 6,
+          "question": "If you run ads: do you retarget people who visited your page and didn't sign up?",
+          "leak": "People who visited and left already know you. Skipping them wastes the first click."
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Get their contact",
+      "areas": "Opt-in page · lead capture",
+      "checks": [
+        {
+          "id": 7,
+          "question": "Does your link in bio go to one page with one goal?",
+          "leak": "Several links make people choose. Many choose none."
+        },
+        {
+          "id": 8,
+          "question": "Can a visitor tell what they get from your sign-up page in 5 seconds?",
+          "leak": "A visitor who can't tell what they get closes the tab."
+        },
+        {
+          "id": 9,
+          "question": "Does your form ask only for what you need?",
+          "leak": "Each extra field gives people another reason to stop."
+        },
+        {
+          "id": 10,
+          "question": "Do you know which post or channel each sign-up came from?",
+          "leak": "Without a source, you can't tell which posts bring leads."
+        },
+        {
+          "id": 11,
+          "question": "Does a welcome email or message go out the moment someone signs up?",
+          "leak": "A sign-up is warmest right after the click. Silence lets that fade."
+        },
+        {
+          "id": 12,
+          "question": "Are new sign-ups tagged so you can tell leads from buyers?",
+          "leak": "Untagged lists get one message for all, and buyers get treated like strangers."
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Get them started",
+      "areas": "Offer · sales page · closing",
+      "checks": [
+        {
+          "id": 13,
+          "question": "Can you name the one painful, measurable problem your offer solves?",
+          "leak": "A vague problem makes a vague offer, and vague offers are easy to ignore."
+        },
+        {
+          "id": 14,
+          "question": "Does your sales page say what you sell and who it's for on the first screen?",
+          "leak": "If the first screen doesn't say it, many visitors won't scroll to find out."
+        },
+        {
+          "id": 15,
+          "question": "Is your price anchored against something real, and does the math add up?",
+          "leak": "A price with nothing to compare against feels high, whatever it is."
+        },
+        {
+          "id": 16,
+          "question": "Are the top objections (time, price, fear, doubt) answered before people ask?",
+          "leak": "Each unanswered doubt becomes an “I'll think about it.”"
+        },
+        {
+          "id": 17,
+          "question": "Is there real proof on the page: testimonials, screenshots or client results?",
+          "leak": "Without proof, the buyer carries all the risk, so they wait."
+        },
+        {
+          "id": 18,
+          "question": "Does your DM or call script lead from the first reply to a booking or a sale?",
+          "leak": "Without a script, good chats stall before anyone asks for the call."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Get them back",
+      "areas": "Nurture · support · upsell",
+      "checks": [
+        {
+          "id": 19,
+          "question": "Do new leads get a 5 to 7 message sequence, each message with a next step?",
+          "leak": "One email is a hello. Trust builds over the sequence."
+        },
+        {
+          "id": 20,
+          "question": "Is there one place your audience gathers: a group, server or channel?",
+          "leak": "Without a home base, your audience drifts back to their feeds."
+        },
+        {
+          "id": 21,
+          "question": "Is there a support email with a reply time you keep?",
+          "leak": "Slow replies after payment make buyers doubt the purchase."
+        },
+        {
+          "id": 22,
+          "question": "Do you follow up with people who viewed the offer and didn't buy?",
+          "leak": "People who viewed the offer were close. No follow-up leaves that sale behind."
+        },
+        {
+          "id": 23,
+          "question": "Right after checkout, is there an upsell that speeds up the result they bought?",
+          "leak": "Right after buying, a buyer is open to the next step."
+        },
+        {
+          "id": 24,
+          "question": "Do you collect testimonials from buyers and show them?",
+          "leak": "Unshared wins are proof you earned and left unused."
+        }
+      ]
+    }
+  ]
+}
