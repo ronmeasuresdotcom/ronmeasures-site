@@ -133,7 +133,8 @@
   // ">" keeps the earlier card when two cards have the same share.
   const weakest = (s) => { let w = null; s.cards.forEach((c) => { const t = tally(c.checks); if (!w || t.share > w.t.share) w = { c: c, t: t }; }); return w.c; };
   // Headlines are in sentence case here. The CSS shows them in lowercase letters (.res h2).
-  const aqua = (t) => '<span class="lk" style="display:inline-block;line-height:.9;padding:.04em .12em .08em;border-radius:.16em;color:#070F1F;background:#2EC4D6">' + esc(t) + '.</span>';
+  const stop = (t) => (/[?!.]$/.test(t) ? '' : '.');   // the card "Do they return?" has its own mark
+  const aqua = (t) => '<span class="lk" style="display:inline-block;line-height:.9;padding:.04em .12em .08em;border-radius:.16em;color:#070F1F;background:#2EC4D6">' + esc(t) + stop(t) + '</span>';
   const notYet = () => {
     const s = STAGES[cur], t = tally(CHECKS[cur]);
     let short = 0;
@@ -153,7 +154,7 @@
       : full.length === 1 ? 'In ' + esc(worst.s.name) + ', fix this first: ' + aqua(c.name)
         : 'Your biggest leak' + (left ? ' so far' : '') + ': ' + aqua(worst.s.name);
     const text = none ? 'Each check in ' + (full.length === 1 ? 'this step' : 'these steps') + ' is Done.' + rest
-      : (full.length === 1 ? esc(c.leak) : 'Start with <b>' + esc(c.name) + '</b>. ' + esc(c.leak)) + rest;
+      : (full.length === 1 ? esc(c.leak) : 'Start with <b>' + esc(c.name) + '</b>' + stop(c.name) + ' ' + esc(c.leak)) + rest;
     resEl.innerHTML = box('<div style="font-size:17px;font-weight:700;color:#C5CBD6">Your result \u00B7 ' + Object.keys(A).length + ' of ' + TOTAL + ' checks answered</div>' +
       '<h2 id="res-h" tabindex="-1" style="margin-top:8px;outline:none">' + headline + '</h2><p style="font-size:20px;line-height:1.5;margin:16px 0 0">' + text + '</p>' +
       rows.map((r) => {
