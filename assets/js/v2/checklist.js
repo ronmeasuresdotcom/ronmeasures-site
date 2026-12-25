@@ -31,7 +31,7 @@
   }
 
   const KEY = 'ronmeasures-marketing-checklist-v2';
-  const LINK = 'https://ronmeasures.com/launch-checklist/?src=';   // share links use the live address, also from the preview
+  const LINK = 'https://ronmeasures.com/launch-checklist/?v=2&src=';   // v=2: X and Telegram keep the old card for the old link
   const WORDS = ['done', 'partly', 'missing'];                     // the backend gets these words for 0, 1 and 2
   const STEPS = STAGES.length;
   const all = (s) => s.cards.reduce((acc, c) => acc.concat(c.checks), []);
@@ -168,7 +168,7 @@
       "<section class=\"card shr\" aria-labelledby=\"shr-h\"><h2 id=\"shr-h\">Know a founder who's about to launch?</h2><p>Send them the checklist. They'll see their own biggest leak.</p><div class=\"shb\">" +
       '<a class="bt bp" target="_blank" rel="noopener" data-ev="share_x" href="https://x.com/intent/post?text=' + encodeURIComponent(SHARE) + '&amp;url=' + encodeURIComponent(LINK + 'share-x') + '">Share on X</a>' +
       '<a class="bt bg" target="_blank" rel="noopener" data-ev="share_telegram" href="https://t.me/share/url?url=' + encodeURIComponent(LINK + 'share-telegram') + '&amp;text=' + encodeURIComponent('Free Marketing Checklist: ' + TOTAL + ' checks to find where you lose customers.') + '">Share on Telegram</a>' +
-      '<button type="button" class="bt bg" data-copy data-ev="share_copy">Copy link</button></div><p class="fine" data-byhand hidden>Copy this link: ' + LINK + 'share-copy</p><span class="sr" data-said role="status"></span></section>';
+      '<button type="button" class="bt bg" data-copy data-ev="share_copy">Copy link</button></div><p class="fine" data-byhand hidden>Copy this link: ' + esc(LINK) + 'share-copy</p><span class="sr" data-said role="status"></span></section>';
   };
   const showBox = (draw) => { gate.hidden = true; draw(); goTo($('#res-h'), resEl.firstElementChild); };
 
