@@ -1,0 +1,23 @@
+/* ronmeasures.com v2: styles of the unsubscribe page only. Load after site.css. */
+
+.un{min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(ellipse 1100px 700px at 50% 34%,#FBFCFD 0%,var(--ground) 62%,#E9ECF1 100%)}
+.un main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 24px}
+.unw{width:100%;max-width:720px;text-align:center}
+.unw svg{display:block;width:112px;height:auto;margin:0 auto 22px}
+.unw h1{margin:0;font-size:clamp(40px,6vw,72px);font-weight:700;letter-spacing:-.045em;line-height:1.05;text-transform:lowercase;outline:none}
+.unw p{margin:16px auto 0;max-width:560px;font-size:20px;line-height:1.5;overflow-wrap:anywhere}
+.unw .sml{font-size:17px;color:var(--body)}
+.unb{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.unw [data-s][hidden]{display:none}
+.unw a{font-weight:600}
+
+/* ---- Added for the live build (not in the design reference) ---- */
+
+/* The script moves focus to the headline of the message that shows, so that a screen reader reads it.
+   A headline is not a control, so it gets no focus ring. The design has "outline:none" on it,
+   but the focus rule of site.css is stronger. This rule is stronger than that one. */
+.unw h1:focus-visible{outline:none}
+
+/* A person can set more space between letters. In a window of 344px or less the word "unsubscribed." then breaks,
+   and no letter is cut. */
+.unw h1{overflow-wrap:anywhere}

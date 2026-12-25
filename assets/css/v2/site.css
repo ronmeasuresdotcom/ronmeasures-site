@@ -1,0 +1,155 @@
+/* ronmeasures.com v2: shared styles for each page.
+   Tokens, type, buttons, glass nav, footer, cards, phone menu, shared motion.
+   The styles of one page are in their own file (home.css, checklist.css, book.css,
+   next.css, privacy.css, unsubscribe.css, 404.css). Load this file first.
+   The rules keep the order of the approved design. Do not sort them. */
+
+:root{
+  --ground:#EEF1F5;   /* page */
+  --ink:#070F1F;      /* text, primary buttons, ink cards */
+  --blue:#0F3A8A;     /* key words, links, numbers, the last section */
+  --aqua:#2EC4D6;     /* the leak, and only the leak */
+  --sky:#9ABEFF;      /* key words and bars on ink */
+  --ice:#E1ECFF;      /* tinted cards */
+  --body:#3D4452;     /* body text */
+  --unlit:#626975;    /* words that are not lit yet */
+}
+
+/* The standby font shows until Inter arrives, or when it does not. It is the font of the system with the widths and
+   the line height of Inter, so most lines break at the same places and the page does not jump. unicode-range: letters,
+   digits and punctuation only, so arrows and check marks do not change. Where the font has another name (Apple),
+   the browser goes on to system-ui. */
+@font-face{font-family:"Inter standby";src:local("Segoe UI"),local("Roboto");font-weight:100 599;font-display:swap;size-adjust:105%;ascent-override:92.3%;descent-override:23%;line-gap-override:0%;unicode-range:U+0-FF,U+2000-206F}
+@font-face{font-family:"Inter standby";src:local("Segoe UI Bold"),local("Roboto Bold");font-weight:600 900;font-display:swap;size-adjust:99%;ascent-override:97.9%;descent-override:24.4%;line-gap-override:0%;unicode-range:U+0-FF,U+2000-206F}
+
+/* Base */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0}
+[hidden]{display:none!important}
+.rm{background:var(--ground);color:var(--ink);font-family:'Inter','Inter standby',system-ui,sans-serif;font-optical-sizing:auto;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.rm a{color:inherit}
+.rm a:hover{color:var(--blue)}
+
+/* Type */
+.h1,.h2{margin:0;font-weight:700;letter-spacing:-0.04em;line-height:1.04;text-transform:lowercase}
+.h1{font-size:clamp(42px,5.6vw,84px)}
+.h2{font-size:clamp(34px,4.2vw,60px)}
+.kw{color:var(--blue)}
+
+/* Cards and grids */
+.card{background:#FFFFFF;border-radius:24px;padding:28px;box-shadow:0 18px 40px rgba(24,30,44,.07),inset 0 0 0 1px rgba(30,38,52,.05)}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.nv{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;font-size:18px;font-weight:500}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+summary::-webkit-details-marker{display:none}
+.pl{transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+details[open] .pl{transform:rotate(45deg)}
+
+/* Liquid Glass (brand guide v3): a clear body, a dark inner rim, a bright top-left rim, a soft shadow below. */
+.pane{border-radius:999px;background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 2px 2px #fff,inset 0 0 0 1.5px rgba(30,38,52,.08),0 18px 40px rgba(24,30,44,.08)}
+
+/* Nav bar. The class "hi" hides it on a fast scroll down (core.js). */
+.hd{position:sticky;top:0;z-index:30;padding:14px clamp(16px,2.8vw,40px) 0;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.hd.hi{transform:translateY(-130%)}
+.navp{max-width:1220px;margin:0 auto;box-sizing:border-box;min-height:68px;display:flex;align-items:center;gap:clamp(14px,2.2vw,30px);padding:0 10px 0 28px}
+
+/* Buttons: bp = ink, bw = white, bg = white with a shadow, bs = small */
+.bt{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;box-sizing:border-box;border-radius:999px;font-size:18px;font-weight:700;text-decoration:none;white-space:nowrap;flex:0 0 auto}
+.bp{background:var(--ink);color:#FFFFFF!important}
+.bw{background:#FFFFFF;color:var(--ink)!important}
+.bg{background:#FFFFFF;color:var(--ink)!important;box-shadow:0 4px 14px rgba(24,30,44,.10)}
+.bs{min-height:48px;padding:0 22px}
+
+/* The leak mark: aqua behind a word */
+.lk{display:inline-block;line-height:.9;padding:.04em .12em .08em;border-radius:.16em;color:var(--ink);background-image:linear-gradient(var(--aqua),var(--aqua))}
+
+/* Motion parts. The class "go" on <html> sets the start states. A page with no script has no "go", so it shows its finished state. */
+.wm{display:inline-block;clip-path:inset(-.16em -.14em -.26em)}
+.ri{display:inline-block}
+.go [data-io] .ri{transform:translateY(135%)}
+.go [data-io].in .ri{transform:none;transition:transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.go .fu{opacity:0;transform:translateY(22px)}
+.go .in .fu,.go .fu.in{opacity:1;transform:none;transition:opacity .6s ease var(--d,0s),transform .6s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.mg{position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.fl{position:absolute;width:24px;height:24px;margin:-12px;border-radius:50%;transform:scale(0);transition:transform .5s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.mg.on .fl{transform:scale(34)}
+.bp.on{color:#FFFFFF!important}
+.ar{display:inline-block;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.mg.on .ar{transform:translateX(5px)}
+@media (max-width:999px){
+  .nv{display:none}
+  .navp{padding-left:20px}
+  .navp svg{height:20px!important}
+}
+
+/* Photo of Ron on a disc, with a glass note. Homepage, "one last step" and "you're booked". */
+.ph{position:relative;display:block;height:520px;width:auto;max-width:100%;object-fit:contain;object-position:50% 100%}
+.disc{position:absolute;left:50%;bottom:40px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(circle at 40% 30%,#FFFFFF,var(--ice));box-shadow:inset 0 0 0 1.5px rgba(30,38,52,.06),0 30px 60px rgba(24,30,44,.10)}
+.note{position:absolute;right:0;bottom:64px;padding:14px 22px;font-size:22px;font-weight:700;letter-spacing:-0.02em;white-space:nowrap}
+.ib{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:var(--ice);color:var(--blue)}
+
+/* Questions that open (details): the height moves, it does not jump */
+.rm{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow:clip;transition:block-size .35s cubic-bezier(.2,.7,.2,1),content-visibility .35s allow-discrete}
+details[open]::details-content{block-size:auto}
+
+/* Focus ring */
+.rm :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.ink :focus-visible,.fld :focus-visible,.res :focus-visible,.pri :focus-visible{outline-color:var(--sky)}
+
+/* Logo, nav links, footer, phone menu */
+.lgo{display:flex;align-items:center;min-height:48px;margin-right:auto}   /* the design had flex:1: the empty part of the bar was a link too */
+.nvs:last-of-type:has(+ .mn){margin-right:18px}
+.nvs{display:flex;align-items:center;gap:clamp(14px,2.2vw,30px)}
+.ftr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 32px;padding:26px 40px;font-size:17px;color:var(--body)}
+.mn{display:none;position:relative}
+.mn summary{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#FFFFFF;cursor:pointer;list-style:none}
+details.mn::details-content{block-size:auto;overflow:visible;transition:none}
+.mn nav{position:absolute;right:0;top:62px;min-width:250px;display:flex;flex-direction:column;padding:10px;border-radius:24px;background:#FFFFFF;box-shadow:0 24px 60px rgba(24,30,44,.22),inset 0 0 0 1px rgba(30,38,52,.06)}
+.mn nav a{display:flex;align-items:center;min-height:52px;padding:0 18px;border-radius:16px;font-size:20px;font-weight:600;text-decoration:none}
+.mn nav a.mnb{margin-top:6px;justify-content:center;background:var(--ink);color:#FFFFFF}
+@media (max-width:999px){
+  .ph{height:400px}
+  .note{bottom:30px;font-size:19px;padding:12px 18px}
+  .disc{width:300px;height:300px;margin-left:-150px}
+  .bt{white-space:normal;max-width:100%;padding-top:10px;padding-bottom:10px;line-height:1.25}
+  .nvs{display:none}
+  .mn{display:block}
+  .ftr{padding:26px 20px}
+}
+@media (max-width:479px){
+  .navp .bs{display:none}
+}
+
+/* ---- Added for the live build (not in the design reference) ---- */
+
+/* The page colour also under a page that is shorter than the window (no white band below the footer).
+   The nav bar is sticky and 82px high: a part that the page scrolls to (a link target, a block that
+   gets the focus, the "skip" target) stops 16px below it and is not behind it. */
+html{background:var(--ground);scroll-padding-top:98px}
+
+/* The pages have one look, the light one. Some phones force dark colours on a light page. That made the ink dots of the
+   cloud almost invisible on a dark ground, so this line keeps the page as it is designed. */
+html{color-scheme:light;color-scheme:only light}
+
+/* "Skip to the main content": off screen until it has keyboard focus */
+.rm .skip{position:absolute;left:16px;top:-80px;z-index:50;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--ink);color:#FFFFFF;font-size:18px;font-weight:700;text-decoration:none}
+.rm .skip:focus{top:16px;color:#FFFFFF}
+
+/* Honeypot field of each form: people do not see it, bots fill it. (The class "hp" is the hero photo in this design.) */
+.trap{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+
+/* Reduced motion: each state shows finished, and nothing moves. "transition:none" and not a very short time: with a short time
+   each change of style came one frame late (interpolate-size makes heights move too), and the page jumped during the load. */
+@media (prefers-reduced-motion:reduce){
+  .rm *,.rm *::before,.rm *::after{transition:none!important;animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+  .rm details::details-content{transition:none}
+}
+
+/* A phone held sideways: the menu is higher than the window. Then it scrolls inside, and each link can be reached. */
+@media (max-height:440px){.mn nav{max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px);overflow-y:auto;scroll-padding:10px 0}}
+
+/* A contrast theme of the system takes the fill colours away. A chosen answer and an open tab keep a fill of their own. */
+@media (forced-colors:active){.rm [aria-pressed="true"],.rm [aria-selected="true"]{background:Highlight!important;color:HighlightText!important;forced-color-adjust:none}
+  .rm [aria-selected="true"] *,.rm [aria-selected="true"] *::after{color:HighlightText!important}
+  .rm [aria-pressed="true"]:focus-visible,.rm [aria-selected="true"]:focus-visible{outline-color:Highlight!important}}

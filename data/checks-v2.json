@@ -1,0 +1,897 @@
+{
+  "version": 2,
+  "name": "The Marketing Checklist",
+  "subtitle": "Find out where you're losing customers.",
+  "totalChecks": 160,
+  "cardCount": 30,
+  "answers": [
+    "done",
+    "partly",
+    "missing"
+  ],
+  "scoring": "card score = missing*2 + partly, divided by the card's check count. Step score = the same over the step. Biggest leak = the step with the highest score, then its weakest card. Ties go to the earlier step. Score 0 everywhere = no leak yet.",
+  "stages": [
+    {
+      "id": "01",
+      "name": "Get noticed",
+      "serviceLine": "Awareness",
+      "checkCount": 37,
+      "cards": [
+        {
+          "id": "c01",
+          "name": "Your profile",
+          "leak": "A visitor decides in seconds. A profile that does not say what you do loses them before the first post.",
+          "checks": [
+            {
+              "id": 1,
+              "question": "Does your bio say what you do and who it is for?"
+            },
+            {
+              "id": 2,
+              "question": "Does your profile picture match your brand on each platform?"
+            },
+            {
+              "id": 3,
+              "question": "Does your X header say what you offer or why people trust you?"
+            },
+            {
+              "id": 4,
+              "question": "Does your bio link go to one clear next step, such as a free tool, a calendar or a form?"
+            },
+            {
+              "id": 5,
+              "question": "Can a visitor see proof on your profile, such as results, numbers or known partners?"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "name": "Your content system",
+          "leak": "Posts for one stage alone build followers with no path to buying.",
+          "checks": [
+            {
+              "id": 6,
+              "question": "Do you have 5 content pillars based on your brand message?"
+            },
+            {
+              "id": 7,
+              "question": "Do your hooks speak to more than one feeling, such as a pain, a desire and a reason to act now?"
+            },
+            {
+              "id": 8,
+              "question": "Do you know which content format fits each stage of the buyer?"
+            },
+            {
+              "id": 9,
+              "question": "Do you post content that reaches people who have never heard of you?"
+            },
+            {
+              "id": 10,
+              "question": "Do you post content that asks people to join your list or community?"
+            },
+            {
+              "id": 11,
+              "question": "Do you post content that shows why you differ from the other options?"
+            },
+            {
+              "id": 12,
+              "question": "Do you post content that teaches and builds trust with your followers?"
+            },
+            {
+              "id": 13,
+              "question": "Do you post content that asks for the sale?"
+            }
+          ]
+        },
+        {
+          "id": "c03",
+          "name": "Your brand look",
+          "leak": "If people can't spot your post without your name, each post starts from zero trust.",
+          "checks": [
+            {
+              "id": 14,
+              "question": "Is your profile picture clear at a small size?"
+            },
+            {
+              "id": 15,
+              "question": "Does your header explain what you do?"
+            },
+            {
+              "id": 16,
+              "question": "Do you have a logo and fixed brand colours?"
+            },
+            {
+              "id": 17,
+              "question": "Do you use the same fonts on each post and page?"
+            },
+            {
+              "id": 18,
+              "question": "Do your posts look like they belong to one brand?"
+            },
+            {
+              "id": 19,
+              "question": "Does your on-camera look and workspace match how you want people to see you?"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "name": "Your brand voice",
+          "leak": "If a person hears you once and can't repeat what you do, the message did not land.",
+          "checks": [
+            {
+              "id": 20,
+              "question": "Can you say what you do in one plain sentence?"
+            },
+            {
+              "id": 21,
+              "question": "Do you repeat the same signature lines across posts?"
+            },
+            {
+              "id": 22,
+              "question": "Do you avoid words that do not fit your brand?"
+            },
+            {
+              "id": 23,
+              "question": "Do your posts repeat one clear message?"
+            },
+            {
+              "id": 24,
+              "question": "Do your intros, hooks and calls to action sound like a person talking?"
+            }
+          ]
+        },
+        {
+          "id": "c05",
+          "name": "How your brand feels",
+          "leak": "If people feel nothing after a post, they forget it.",
+          "checks": [
+            {
+              "id": 25,
+              "question": "Does your content give people one specific feeling, such as safe, inspired, confident or challenged?"
+            },
+            {
+              "id": 26,
+              "question": "Do people understand who they can become when they work with you?"
+            },
+            {
+              "id": 27,
+              "question": "Does your energy on screen match your message?"
+            },
+            {
+              "id": 28,
+              "question": "Does your content make people think or feel something?"
+            },
+            {
+              "id": 29,
+              "question": "Does your audience feel part of a group?"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "name": "If you run paid ads",
+          "leak": "One ad with one headline tells you nothing about what works.",
+          "checks": [
+            {
+              "id": 30,
+              "question": "Do you run ads to people who have never seen you?"
+            },
+            {
+              "id": 31,
+              "question": "Do you run ads to people who visited your page and left?"
+            },
+            {
+              "id": 32,
+              "question": "Do you run ads with a real deadline to people who are close to buying?"
+            },
+            {
+              "id": 33,
+              "question": "Do you have 3 video ads or more, such as a sales video, a positioning video and a testimonial?"
+            },
+            {
+              "id": 34,
+              "question": "Do you test more than one headline?"
+            },
+            {
+              "id": 35,
+              "question": "Do you test more than one version of the main ad text?"
+            },
+            {
+              "id": 36,
+              "question": "Do you have a soft, a medium and a direct call to action?"
+            },
+            {
+              "id": 37,
+              "question": "Do you keep a list of 5 to 10 hooks to test?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Get their contact",
+      "serviceLine": "Acquisition",
+      "checkCount": 13,
+      "cards": [
+        {
+          "id": "c07",
+          "name": "Your free offer",
+          "leak": "Attention with no free next step stays on the platform. You can't write to a view.",
+          "checks": [
+            {
+              "id": 38,
+              "question": "Do you have a free tool, guide or checklist that people get for their email?"
+            },
+            {
+              "id": 39,
+              "question": "Do you have a free community, such as a Telegram or Discord group?"
+            },
+            {
+              "id": 40,
+              "question": "Do you have written scripts for DM prompts, comment keywords and call invites?"
+            },
+            {
+              "id": 41,
+              "question": "Does each link go to the page that the call to action promised?"
+            }
+          ]
+        },
+        {
+          "id": "c08",
+          "name": "Your opt-in page",
+          "leak": "If a visitor can't tell what they get in 5 seconds, they leave and you get no email.",
+          "checks": [
+            {
+              "id": 42,
+              "question": "Does the headline tell people what they get?"
+            },
+            {
+              "id": 43,
+              "question": "Does the page answer \"why should I join?\" at one glance?"
+            },
+            {
+              "id": 44,
+              "question": "Does the page have one goal only?"
+            },
+            {
+              "id": 45,
+              "question": "Does the form ask for the fields you need and no more?"
+            },
+            {
+              "id": 46,
+              "question": "Does the thank-you page send people to the next step?"
+            },
+            {
+              "id": 47,
+              "question": "Do you track the source of each lead?"
+            }
+          ]
+        },
+        {
+          "id": "c09",
+          "name": "Lead capture",
+          "leak": "A lead who hears nothing in the first hour forgets why they joined.",
+          "checks": [
+            {
+              "id": 48,
+              "question": "Does your form send each new lead into an automation?"
+            },
+            {
+              "id": 49,
+              "question": "Does each new lead get a welcome email at once?"
+            },
+            {
+              "id": 50,
+              "question": "Does each new lead get a tag or join a list?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Get them started",
+      "serviceLine": "Conversion",
+      "checkCount": 55,
+      "cards": [
+        {
+          "id": "c10",
+          "name": "Your pages",
+          "leak": "A missing page is a dead end. The visitor has no place to go next.",
+          "checks": [
+            {
+              "id": 51,
+              "question": "Is your domain short and easy to remember?"
+            },
+            {
+              "id": 52,
+              "question": "Does each product page show the details, the features and a clear button?"
+            },
+            {
+              "id": 53,
+              "question": "Does your checkout use a secure payment provider or wallet payment?"
+            },
+            {
+              "id": 54,
+              "question": "Do you have a privacy policy and a terms page?"
+            },
+            {
+              "id": 55,
+              "question": "Does your sales page show the change the buyer gets, in clear copy and visuals?"
+            },
+            {
+              "id": 56,
+              "question": "Do you have a page for your free offer?"
+            },
+            {
+              "id": 57,
+              "question": "Does your thank-you page point to the next resource or offer?"
+            },
+            {
+              "id": 58,
+              "question": "If you run a webinar or free training, does it have a registration page?"
+            }
+          ]
+        },
+        {
+          "id": "c11",
+          "name": "Your sales page",
+          "leak": "If you have to push the offer by hand, the page is not selling.",
+          "checks": [
+            {
+              "id": 59,
+              "question": "Is it clear what you sell in the first few seconds?"
+            },
+            {
+              "id": 60,
+              "question": "Is it clear who the offer is for?"
+            },
+            {
+              "id": 61,
+              "question": "Does the page state what only you offer?"
+            },
+            {
+              "id": 62,
+              "question": "Does the page explain how the offer differs from the other options?"
+            },
+            {
+              "id": 63,
+              "question": "Does the page show the price with a clear breakdown and a comparison point?"
+            },
+            {
+              "id": 64,
+              "question": "Does the page show bonuses or a discount with a real limit?"
+            },
+            {
+              "id": 65,
+              "question": "Does the page show what the buyer loses if they wait?"
+            },
+            {
+              "id": 66,
+              "question": "Are the buttons clear and easy to find?"
+            },
+            {
+              "id": 67,
+              "question": "Does the page show proof that a person tried the offer and got a result?"
+            },
+            {
+              "id": 68,
+              "question": "Does the page have a guarantee or another way to lower the buyer's risk?"
+            },
+            {
+              "id": 69,
+              "question": "Does the page have an FAQ that answers the main objections?"
+            }
+          ]
+        },
+        {
+          "id": "c12",
+          "name": "Your checkout",
+          "leak": "A doubt at the pay button ends the sale. The buyer was one click away.",
+          "checks": [
+            {
+              "id": 70,
+              "question": "Does the price match the sales page?"
+            },
+            {
+              "id": 71,
+              "question": "Do the discounts and bonuses show at checkout?"
+            },
+            {
+              "id": 72,
+              "question": "Is there short proof near the pay button?"
+            },
+            {
+              "id": 73,
+              "question": "Does the page state what happens after payment, step by step?"
+            },
+            {
+              "id": 74,
+              "question": "Does the buyer get a confirmation and a first step right after payment?"
+            },
+            {
+              "id": 75,
+              "question": "Does the page answer payment questions?"
+            },
+            {
+              "id": 76,
+              "question": "Does the page say how the buyer gets access?"
+            },
+            {
+              "id": 77,
+              "question": "Does the page give refund terms or a support contact?"
+            },
+            {
+              "id": 78,
+              "question": "Does the page answer the last doubts about paying?"
+            }
+          ]
+        },
+        {
+          "id": "c13",
+          "name": "Visitors who left",
+          "leak": "Most visitors leave on the first visit. With no second touch, you paid for that visit once and lost it.",
+          "checks": [
+            {
+              "id": 79,
+              "question": "Do you have testimonials or proof ready for people who visited and left?"
+            },
+            {
+              "id": 80,
+              "question": "Do you send reminders of the offer?"
+            },
+            {
+              "id": 81,
+              "question": "Do you keep an audience of people who viewed the offer, connected a wallet or started checkout?"
+            }
+          ]
+        },
+        {
+          "id": "c14",
+          "name": "Nurture messages",
+          "leak": "A lead who gets one email and then silence buys from the next brand that writes.",
+          "checks": [
+            {
+              "id": 82,
+              "question": "Do you have 5 to 7 emails or messages ready for new leads?"
+            },
+            {
+              "id": 83,
+              "question": "Do those messages teach something useful?"
+            },
+            {
+              "id": 84,
+              "question": "Do you have emails ready for the next offer after a purchase?"
+            },
+            {
+              "id": 85,
+              "question": "Does each message end with one next step, such as a call, a purchase or an event?"
+            }
+          ]
+        },
+        {
+          "id": "c15",
+          "name": "Sales follow-up",
+          "leak": "A person who almost bought needs one reminder. Without it, the sale is gone.",
+          "checks": [
+            {
+              "id": 86,
+              "question": "Do you send a second message to people who did not buy?"
+            },
+            {
+              "id": 87,
+              "question": "Do you remind people who viewed the offer or left the checkout?"
+            },
+            {
+              "id": 88,
+              "question": "If the offer has a real deadline or bonus, do you send a reminder?"
+            }
+          ]
+        },
+        {
+          "id": "c16",
+          "name": "Your DMs",
+          "leak": "A DM with no script turns into small talk. The person never hears the offer.",
+          "checks": [
+            {
+              "id": 89,
+              "question": "Is there one clear entry point to your DMs, such as a comment keyword or a free offer?"
+            },
+            {
+              "id": 90,
+              "question": "Do you have questions ready that find the person's main pain?"
+            },
+            {
+              "id": 91,
+              "question": "Do you have a script that introduces the offer?"
+            },
+            {
+              "id": 92,
+              "question": "Do you have a script that moves from the chat to the pitch?"
+            },
+            {
+              "id": 93,
+              "question": "Do you have answers ready for the time, money, fear and doubt objections?"
+            },
+            {
+              "id": 94,
+              "question": "Does the chat end with a call link or a checkout link?"
+            },
+            {
+              "id": 95,
+              "question": "Do you write again to people who stopped replying?"
+            },
+            {
+              "id": 96,
+              "question": "Do you have a reminder script for a real deadline?"
+            }
+          ]
+        },
+        {
+          "id": "c17",
+          "name": "Your chatbot",
+          "leak": "A bot that greets and stops makes the lead wait for a person. Most leads do not wait.",
+          "checks": [
+            {
+              "id": 97,
+              "question": "Does the chatbot send a welcome message?"
+            },
+            {
+              "id": 98,
+              "question": "Does it ask questions that qualify the lead?"
+            },
+            {
+              "id": 99,
+              "question": "Does it show menu options, such as learn, apply, book, buy and support?"
+            },
+            {
+              "id": 100,
+              "question": "Does it have answers for common questions?"
+            },
+            {
+              "id": 101,
+              "question": "Does it tag people by what they do?"
+            },
+            {
+              "id": 102,
+              "question": "Does it deliver the free offer?"
+            },
+            {
+              "id": 103,
+              "question": "Does it include a sales call to action?"
+            },
+            {
+              "id": 104,
+              "question": "Does it send a message when a chat stops?"
+            },
+            {
+              "id": 105,
+              "question": "Does it sort leads into cold, warm and hot?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Get them back",
+      "serviceLine": "Retention",
+      "checkCount": 55,
+      "cards": [
+        {
+          "id": "c18",
+          "name": "Do they return?",
+          "leak": "Impressions aren't users. If you can't say who is still there on day 30, you can't fix why they leave.",
+          "checks": [
+            {
+              "id": 106,
+              "question": "Do you know how many users are still active after 30 days?"
+            },
+            {
+              "id": 107,
+              "question": "Do you know what share of buyers buy again?"
+            },
+            {
+              "id": 108,
+              "question": "Do you know what happens to your numbers when the rewards or the trial end?"
+            },
+            {
+              "id": 109,
+              "question": "Do you ask people why they leave?"
+            }
+          ]
+        },
+        {
+          "id": "c19",
+          "name": "Onboarding",
+          "leak": "A buyer who does not know the first step asks for a refund or goes quiet.",
+          "checks": [
+            {
+              "id": 110,
+              "question": "Does each buyer get a confirmation email after purchase?"
+            },
+            {
+              "id": 111,
+              "question": "Does each buyer get access details, such as the link, the login and the instructions?"
+            },
+            {
+              "id": 112,
+              "question": "Does each buyer get a welcome message in the group or portal?"
+            }
+          ]
+        },
+        {
+          "id": "c20",
+          "name": "Delivery",
+          "leak": "Each manual step in delivery is a wait for the buyer and a task for you.",
+          "checks": [
+            {
+              "id": 113,
+              "question": "Does access to the product or service start with no manual step?"
+            },
+            {
+              "id": 114,
+              "question": "Do files or modules arrive with no manual step?"
+            },
+            {
+              "id": 115,
+              "question": "Does the delivery message include a support contact or the next step?"
+            }
+          ]
+        },
+        {
+          "id": "c21",
+          "name": "Support channels",
+          "leak": "A stuck user with no answer leaves, and tells others why.",
+          "checks": [
+            {
+              "id": 116,
+              "question": "Is your official support email active?"
+            },
+            {
+              "id": 117,
+              "question": "Do you state a reply time, such as 24 to 48 hours?"
+            },
+            {
+              "id": 118,
+              "question": "Does a person watch the chat or inbox?"
+            },
+            {
+              "id": 119,
+              "question": "Does an auto-reply confirm that you got the message?"
+            },
+            {
+              "id": 120,
+              "question": "Is there a clear path for issues that stay unsolved?"
+            }
+          ]
+        },
+        {
+          "id": "c22",
+          "name": "Your community",
+          "leak": "A silent group teaches members that nothing happens there.",
+          "checks": [
+            {
+              "id": 121,
+              "question": "Do you have a community for buyers or members, such as a Telegram, Discord or Circle group?"
+            },
+            {
+              "id": 122,
+              "question": "Does the group have rules and your branding?"
+            },
+            {
+              "id": 123,
+              "question": "Is a welcome post pinned?"
+            },
+            {
+              "id": 124,
+              "question": "Do you plan weekly prompts that start a conversation?"
+            },
+            {
+              "id": 125,
+              "question": "Do you have a schedule of useful content for the group?"
+            }
+          ]
+        },
+        {
+          "id": "c23",
+          "name": "Announcements",
+          "leak": "If leads and buyers get the same message, one of the two groups stops reading.",
+          "checks": [
+            {
+              "id": 126,
+              "question": "Do you have one main announcement channel?"
+            },
+            {
+              "id": 127,
+              "question": "Does a new member get a clear first message?"
+            },
+            {
+              "id": 128,
+              "question": "Do you have scripts for reminders, drops and updates?"
+            },
+            {
+              "id": 129,
+              "question": "Are the links for events, calls and offers ready?"
+            },
+            {
+              "id": 130,
+              "question": "Do you separate leads, buyers and active clients?"
+            }
+          ]
+        },
+        {
+          "id": "c24",
+          "name": "Help by email",
+          "leak": "A slow or missing answer on an access problem costs you the user and the next sale.",
+          "checks": [
+            {
+              "id": 131,
+              "question": "Do members know which email to write to for help?"
+            },
+            {
+              "id": 132,
+              "question": "Do you have reply templates for common questions, onboarding and access issues?"
+            },
+            {
+              "id": 133,
+              "question": "Is there a clear path for technical problems?"
+            }
+          ]
+        },
+        {
+          "id": "c25",
+          "name": "Content for members",
+          "leak": "Members who stop learning from you stop opening your messages.",
+          "checks": [
+            {
+              "id": 134,
+              "question": "Do new members get a welcome sequence?"
+            },
+            {
+              "id": 135,
+              "question": "Do you have educational posts or emails ready?"
+            },
+            {
+              "id": 136,
+              "question": "Do you schedule stories or case studies?"
+            }
+          ]
+        },
+        {
+          "id": "c26",
+          "name": "Events",
+          "leak": "A live session gives members a reason to return this week.",
+          "checks": [
+            {
+              "id": 137,
+              "question": "Do you run a live session each week or each month?"
+            },
+            {
+              "id": 138,
+              "question": "Do you send reminders before each event?"
+            },
+            {
+              "id": 139,
+              "question": "Do you share a replay or a post after each event?"
+            }
+          ]
+        },
+        {
+          "id": "c27",
+          "name": "Relationships",
+          "leak": "People stay where they are seen. A win that nobody posts is proof you never use.",
+          "checks": [
+            {
+              "id": 140,
+              "question": "Do you collect testimonials and show them?"
+            },
+            {
+              "id": 141,
+              "question": "Do you contact members one to one when they need it?"
+            },
+            {
+              "id": 142,
+              "question": "Do you post member wins and milestones?"
+            }
+          ]
+        },
+        {
+          "id": "c28",
+          "name": "Your next offer",
+          "leak": "A buyer with no next offer has one way to stay: buy the same thing again.",
+          "checks": [
+            {
+              "id": 143,
+              "question": "Does your next offer relate to what the buyer bought first?"
+            },
+            {
+              "id": 144,
+              "question": "Does it make the first result better or faster?"
+            },
+            {
+              "id": 145,
+              "question": "Does your side offer solve a connected problem?"
+            },
+            {
+              "id": 146,
+              "question": "Do you show the next offer right after checkout?"
+            },
+            {
+              "id": 147,
+              "question": "Do you show the side offer at a milestone, such as a finished module?"
+            },
+            {
+              "id": 148,
+              "question": "Do you send a reminder if the buyer skipped the offer the first time?"
+            }
+          ]
+        },
+        {
+          "id": "c29",
+          "name": "Message and price",
+          "leak": "A next offer that reads as a random extra gets skipped.",
+          "checks": [
+            {
+              "id": 149,
+              "question": "Does the next offer explain what is missing without it?"
+            },
+            {
+              "id": 150,
+              "question": "Does the side offer explain how it fits with what the buyer has?"
+            },
+            {
+              "id": 151,
+              "question": "Can you state the benefit in one clear sentence?"
+            },
+            {
+              "id": 152,
+              "question": "Is the next offer priced higher than the first one, or clearly a premium?"
+            },
+            {
+              "id": 153,
+              "question": "Is the side offer priced at the same level or lower?"
+            },
+            {
+              "id": 154,
+              "question": "Does the price difference make sense to the buyer?"
+            }
+          ]
+        },
+        {
+          "id": "c30",
+          "name": "Proof and placement",
+          "leak": "An offer the buyer never sees can't sell.",
+          "checks": [
+            {
+              "id": 155,
+              "question": "Do you have testimonials about this specific offer?"
+            },
+            {
+              "id": 156,
+              "question": "Do you have case studies that show the added result?"
+            },
+            {
+              "id": 157,
+              "question": "Does the offer include a guarantee or another reassurance?"
+            },
+            {
+              "id": 158,
+              "question": "Does the offer have one clear call to action?"
+            },
+            {
+              "id": 159,
+              "question": "Does the call to action sit where the buyer feels the most interest?"
+            },
+            {
+              "id": 160,
+              "question": "Can the buyer see the offer in the dashboard, the emails or the onboarding?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

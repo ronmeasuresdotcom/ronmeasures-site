@@ -1,0 +1,35 @@
+/* ronmeasures.com v2: styles of "one last step" and "you're booked". Load after site.css. */
+
+.tyw{max-width:1200px;margin:0 auto;padding:112px 24px 40px}
+.tyg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.typ{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:520px}
+.typ .ph{height:500px;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
+.env{position:absolute;left:2%;top:70px;width:112px;height:84px;border-radius:16px;background:#FFFFFF;box-shadow:0 18px 40px rgba(24,30,44,.16);display:flex;align-items:center;justify-content:center;color:var(--blue);transform:rotate(-8deg)}
+.env b{position:absolute;right:-10px;top:-10px;min-width:30px;height:30px;border-radius:99px;background:var(--blue);color:#FFFFFF;font-size:17px;display:flex;align-items:center;justify-content:center}
+.mail{margin-top:16px;padding:14px 18px;border-radius:14px;background:#F3F5F8;font-size:17px;line-height:1.4}
+.mail b{margin-right:10px}
+.mail span{color:var(--body)}
+.pri{margin-top:18px;padding:24px;border-radius:24px;background:var(--ink);color:#FFFFFF}
+.pri .who{display:flex;gap:16px;align-items:center}
+.pri .who div{min-width:0}
+.pri p{margin:14px 0 18px;font-size:19px;line-height:1.45}
+.av{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.mor{margin-top:44px}
+.mor .card{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:24px}
+.mor h3{margin:12px 0 0;font-size:22px;letter-spacing:-0.02em;line-height:1.2}
+.mor p{margin:0 0 14px;font-size:18px;line-height:1.45;color:var(--body)}
+.mor .bt{margin-top:auto}
+@media (max-width:999px){
+  .tyw{padding-left:16px;padding-right:16px}
+  .tyg{grid-template-columns:minmax(0,1fr)}
+  .typ{min-height:0}
+  .typ .ph{height:320px}
+  .env{left:0;top:30px}
+  .tyg>.card{padding:24px 20px!important}
+  .pri{padding:20px}
+}
+
+/* ---- Added for the live build (not in the design reference) ---- */
+
+/* No email went out (the checklist adds ?mail=0 to the address then): the parts that speak of an email do not show */
+.nomail .env,.nomail .note,.nomail .tyg>.card>p,.nomail .mail,.nomail .mor .card:last-child{display:none}

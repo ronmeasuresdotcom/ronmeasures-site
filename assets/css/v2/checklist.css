@@ -1,0 +1,86 @@
+/* ronmeasures.com v2: styles of The Marketing Checklist only. Load after site.css. */
+
+.ckw{max-width:920px;margin:0 auto;padding:118px 16px 56px}
+.tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:26px}
+.tab{appearance:none;border:0;cursor:pointer;text-align:left;font:inherit;color:var(--ink);padding:14px 18px;border-radius:20px;background:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(30,38,52,.08);min-height:76px}
+.tab b{display:block;font-size:19px;letter-spacing:-0.02em}
+.tab span{font-size:16px;color:#6B717C}
+.tab.on{background:var(--ink);color:#FFFFFF}
+.tab.on span{color:#C5CBD6}
+.tab.ok b::after{content:" \2713";color:var(--blue)}
+.tab.on.ok b::after{color:var(--sky)}
+.cc{margin-top:16px;padding:22px 24px}
+.cc h3{margin:0;font-size:24px;letter-spacing:-0.02em}
+.cc .sm{font-size:16px;color:#6B717C;margin-top:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:14px 0;border-top:1px solid #E3E7EC;margin-top:14px}
+.row+.row{margin-top:0}
+.row p{margin:0;flex:1 1 320px;font-size:18px;line-height:1.4;font-weight:500}
+.ans{display:flex;gap:6px}
+.ans button{appearance:none;border:0;cursor:pointer;font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 16px;border-radius:99px;background:var(--ground);color:var(--body)}
+.ans button[aria-pressed="true"][data-v="0"]{background:var(--blue);color:#FFFFFF}
+.ans button[aria-pressed="true"][data-v="1"]{background:var(--ice);color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+.ans button[aria-pressed="true"][data-v="2"]{background:var(--aqua);color:var(--ink)}
+.lkl{margin-top:12px;padding:12px 16px;border-radius:14px;background:#E9F8FA;color:#07505C;font-size:17px;font-weight:600}
+.bar{height:10px;border-radius:10px;background:#DDE1E7;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:10px;transition:width .4s cubic-bezier(.2,.7,.2,1)}
+.res{margin-top:22px;border-radius:32px;padding:32px;background:var(--ink);color:#FFFFFF}
+.res h2{margin:0;font-size:clamp(30px,4vw,48px);letter-spacing:-0.04em;line-height:1.05;text-transform:lowercase}
+.res .lk{font-size:inherit}
+.srow{display:grid;grid-template-columns:196px minmax(0,1fr) 56px;gap:12px;align-items:center;font-size:17px;margin-top:12px}
+.srow .bar{margin:0;background:rgba(255,255,255,.16)}
+.ft{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-top:22px}
+button.bt{border:0;cursor:pointer;font-family:inherit}
+.ck2{margin:0;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-0.04em;line-height:1.05;text-transform:lowercase}
+.sth{margin-top:34px;outline:none}
+.sth p{margin:6px 0 0;font-size:18px;font-weight:700;color:var(--blue)}
+.gate{margin-top:22px;padding:32px}
+.gate .fld2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:22px}
+.gate label{display:block;font-size:17px;font-weight:700;margin-bottom:6px}
+.gate input{width:100%;box-sizing:border-box;min-height:54px;padding:0 18px;border:1.5px solid #8A919D;border-radius:16px;background:#FFFFFF;color:var(--ink);font:inherit;font-size:18px}
+.gate input[aria-invalid="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.gate .er{display:block;margin-top:6px;font-size:16px;font-weight:700;color:var(--ink)}
+.gate .er[hidden]{display:none}
+.gate .fine{margin:16px 0 0;font-size:16px;line-height:1.45;color:var(--body)}
+.shr{margin-top:16px;padding:28px 32px}
+.shr h2{margin:0;font-size:26px;letter-spacing:-.03em;line-height:1.15}
+.shr p{margin:8px 0 0;font-size:18px;line-height:1.5}
+.shb{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.shr .fine{font-size:16px;overflow-wrap:anywhere}
+.lnk{appearance:none;border:0;background:none;cursor:pointer;font:inherit;font-size:17px;font-weight:700;color:var(--blue);text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0}
+@media (max-width:999px){
+  button.bt{text-align:left}
+}
+@media (max-width:560px){
+  .gate,.res{padding:24px 20px}
+  .srow{grid-template-columns:118px minmax(0,1fr) 48px;gap:10px}
+  .cc{padding:20px 18px}
+  .ans{width:100%}
+  .ans button{flex:1;padding:0 8px}
+}
+
+/* ---- Added for the live build (not in the design reference) ---- */
+
+/* The line that shows when a send fails. It looks like the field errors. */
+.gate p.er{margin:14px 0 0;line-height:1.45}
+
+/* "Check your inbox ..." in the result box, above its two buttons */
+.res .inb{margin:22px 0 0;font-size:18px;font-weight:700;line-height:1.4}
+
+/* Until the script draws the open step, its place keeps one window of room. Then the parts
+   under it start below the first screen and do not jump when the checks come in.
+   Only where scripts run: with scripts off no step comes, and the empty place stays empty. */
+@media (scripting: enabled){
+  [data-body]:empty::before{content:"";display:block;height:100vh}
+}
+
+/* The example text in an empty field: the same grey as in the other forms, 4.9:1 on white in each browser */
+.gate ::placeholder{color:#6B717C;opacity:1}
+
+/* With a mouse: the answer or the step under the pointer lights up. It looks different from a chosen answer:
+   white with a grey edge. Each answer also takes 3px of the gap on its two sides, so there is no dead strip between them. */
+@media (hover:hover) and (pointer:fine){
+  .ans button:not([aria-pressed="true"]):hover{background:#FFFFFF;color:var(--ink);box-shadow:inset 0 0 0 1.5px #8A919D}
+  .ans button{position:relative}
+  .ans button::before{content:"";position:absolute;inset:0 -3px}
+  .tab:not(.on):hover{box-shadow:inset 0 0 0 1.5px var(--blue)}
+}
